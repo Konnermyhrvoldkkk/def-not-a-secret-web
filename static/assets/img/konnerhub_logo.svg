@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#61a0ff"/>
+      <stop offset="100%" stop-color="#2b6fd6"/>
+    </radialGradient>
+  </defs>
+  <rect width="100%" height="100%" rx="64" ry="64" fill="#ffffff00"/>
+  <circle cx="256" cy="256" r="240" fill="#ffffff" stroke="#00000000" />
+  <!-- three colored arcs (inspired by retro browser motif) -->
+  <path d="M256 32 A224 224 0 0 1 464 256 L344 256 A88 88 0 0 0 256 168 Z" fill="#f44336" />
+  <path d="M464 256 A224 224 0 0 1 256 480 L256 360 A88 88 0 0 0 344 256 Z" fill="#ffeb3b" />
+  <path d="M256 480 A224 224 0 0 1 48 256 L168 256 A88 88 0 0 0 256 344 Z" fill="#4caf50" />
+  <!-- center circle -->
+  <circle cx="256" cy="256" r="88" fill="url(#g)" />
+  <!-- subtle inner ring -->
+  <circle cx="256" cy="256" r="120" fill="none" stroke="#00000020" stroke-width="8" />
+</svg>
