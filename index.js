@@ -40,8 +40,8 @@ app.get("/portal", (req, res) => {
 app.get("/dashboard", (req, res) => {
   res.sendFile(path.join(__dirname, "static", "agloader.html"));
 });
-app.get("/snorlax", (req, res) => {
-  res.sendFile(path.join(__dirname, "static/people-secrets/", "snorlax.html"));
+app.get("/konnerhub", (req, res) => {
+  res.sendFile(path.join(__dirname, "static/people-secrets/", "konnerhub.html"));
 });
 app.get("/tlochsta", (req, res) => {
   res.sendFile(path.join(__dirname, "static/people-secrets/", "tlochsta.html"));
@@ -82,7 +82,7 @@ server.on("upgrade", (req, socket, head) => {
 });
 
 server.on("listening", () => {
-  console.log(`Snorlax's Cave listening on port ${process.env.PORT}`);
+  console.log(`KonnerHub listening on port ${process.env.PORT}`);
 });
 
 server.listen({

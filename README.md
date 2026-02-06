@@ -1,7 +1,7 @@
 <div align="center">
   
-# Welcome to Snorlax's Cave!
-Snorlax's Cave is a UV built proxy and game site **(v2.0 Release)**
+# Welcome to KonnerHub!
+KonnerHub is a UV built proxy and game site **(v2.0 Release)**
 </div>
 
 ## We offer:
@@ -25,7 +25,7 @@ git clone https://github.com/SPS-Services/Snorlaxs-Cave-v2.git
 ```bash
 cd snorlaxs cave
 ```
-### Use NodeJS to start Snorlax
+### Use NodeJS to start KonnerHub
 ```bash
 node index.js
 ```
@@ -40,4 +40,4 @@ node index.js
 [![Deploy to Koyeb](https://binbashbanana.github.io/deploy-buttons/buttons/remade/koyeb.svg)](https://app.koyeb.com/deploy?type=git&repository=github.com/SPS-Services/Snorlaxs-Cave-v2&branch=main&name=Snorlaxs-Cave)
 [![Deploy to Render](https://binbashbanana.github.io/deploy-buttons/buttons/remade/render.svg)](https://render.com/deploy?repo=https://github.com/SPS-Services/Snorlaxs-Cave-v2)
 [![Deploy with Vercel](https://binbashbanana.github.io/deploy-buttons/buttons/remade/vercel.svg)](https://vercel.com/new/clone?repositoryurl=https://github.com/SPS-Services/Snorlaxs-Cave-v2)
-## **[SUPPORT US!](https://patreon.com/SnorlaxCave)**
+## **[SUPPORT US!](https://patreon.com/KonnerHub)**

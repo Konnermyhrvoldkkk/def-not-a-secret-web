@@ -1,7 +1,7 @@
 {
-  "name": "snorlaxcave",
+  "name": "konnerhub",
   "version": "1.0.0",
-  "description": "Snorlax's Cave",
+  "description": "KonnerHub",
   "type": "module",
   "engines": {
     "npm": ">=7.0.0",

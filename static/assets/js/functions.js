@@ -12,16 +12,16 @@ function apps(url) {
   }
   
   function ourDiscord() {
-      window.location.href = 'https://discord.gg/snorlaxscave';
+      window.location.href = 'https://discord.gg/konnerhub';
   }
   
   
   function patreon() {
-      window.location.href = 'https://patreon.com/SnorlaxCave';
+      window.location.href = 'https://patreon.com/KonnerHub';
   }
   
   function email() {
-      window.location.href = 'birdy@snorlaxscave.site';
+      window.location.href = 'contact@konnerhub.site';
   }
   
   function ourgithub() {
